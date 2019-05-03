@@ -12,8 +12,8 @@ Harmony patching generates a standalone DLL for each patch, and applies them at 
 
 ### Software Requirements:
 
-Microsoft .NET Framework 3.5
+[Microsoft .NET Framework 3.5](https://www.microsoft.com/en-ca/download/details.aspx?id=21)
 
-DMT Latest Release
+[DMT Latest Release](https://github.com/HAL-NINE-THOUSAND/DMT/releases/download/v1.0/DMTv1.0.zip)
 
 
